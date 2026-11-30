@@ -1,6 +1,7 @@
 { ... }:
 {
   imports = [
+    ./antigravity-cli.nix
     ./claude-code.nix
     ./freecad.nix
     ./mcp.nix
