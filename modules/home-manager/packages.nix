@@ -7,5 +7,6 @@
     unsloth-desktop
     vlc
     obsidian
+    onlyoffice-desktopeditors
   ];
 }
