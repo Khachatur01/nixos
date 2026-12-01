@@ -7,6 +7,7 @@
     usbutils
     vim
     wget
+    wl-clipboard
   ];
 
   programs.zsh.enable = true;
