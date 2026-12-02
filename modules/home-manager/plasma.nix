@@ -1,4 +1,9 @@
-{ config, lib, ... }:
+{
+  config,
+  lib,
+  pkgs,
+  ...
+}:
 {
   options.custom.plasma.restoreSession = lib.mkEnableOption "restoring the previous session after login";
 
@@ -112,4 +117,20 @@
       };
     };
   };
+
+  # plasma-manager writes kscreenlockerrc and powerdevilrc to disk without
+  # telling the running Plasma daemons to re-read them, so changes wouldn't
+  # take effect until the next login. Notify them over D-Bus when a session
+  # is active.
+  config.home.activation.reload-plasma-config = lib.hm.dag.entryAfter [ "configure-plasma" ] ''
+    if [ -n "''${DBUS_SESSION_BUS_ADDRESS:-}" ]; then
+      $DRY_RUN_CMD ${pkgs.systemd}/bin/busctl --user --auto-start=no --timeout=5 call \
+        org.kde.screensaver /ScreenSaver org.kde.screensaver configure \
+        >/dev/null 2>&1 || true
+      $DRY_RUN_CMD ${pkgs.systemd}/bin/busctl --user --auto-start=no --timeout=5 call \
+        org.kde.Solid.PowerManagement /org/kde/Solid/PowerManagement \
+        org.kde.Solid.PowerManagement reparseConfiguration \
+        >/dev/null 2>&1 || true
+    fi
+  '';
 }
