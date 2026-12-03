@@ -8,5 +8,6 @@
     vlc
     obsidian
     onlyoffice-desktopeditors
+    google-chrome
   ];
 }
