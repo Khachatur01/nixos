@@ -24,6 +24,8 @@
       url = "github:Khachatur01/ensemble";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # Local checkout; keeps its own pinned nixpkgs and Rust toolchain.
+    memory.url = "git+file:///run/media/ssd2/self/projects/ephen/memory";
   };
 
   outputs =
