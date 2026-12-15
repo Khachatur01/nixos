@@ -63,11 +63,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797351711,
-        "narHash": "sha256-xiDBC4cIX7eRGcIbr7VwwaFFrA+CqD+H+D9BKS18/5Y=",
+        "lastModified": 1797352353,
+        "narHash": "sha256-+kCx3plU4UlV/x/TKXS/tZAntRpMvYhVJu1HoJUShUg=",
         "ref": "refs/heads/master",
-        "rev": "b2d17a0a75dcd2e72ea246e90b6fd9fcab7973d9",
-        "revCount": 9,
+        "rev": "1e666fb3af4751993d9179e0f65cfbdf6fb405cc",
+        "revCount": 10,
         "type": "git",
         "url": "file:///run/media/ssd2/self/projects/ephen/memory"
       },
