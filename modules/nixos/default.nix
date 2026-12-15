@@ -6,7 +6,7 @@
     ./ensemble.nix
     ./home-manager.nix
     ./locale.nix
-    ./memory.nix
+    ./mnemosyne.nix
     ./networking.nix
     ./wireguard.nix
     ./nix.nix

@@ -57,17 +57,17 @@
         "type": "github"
       }
     },
-    "memory": {
+    "mnemosyne": {
       "inputs": {
         "nixpkgs": "nixpkgs",
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1797343408,
-        "narHash": "sha256-eWDCY2De3JOVjRCBJ8oHLyHIszylMkbcpDZEQHTnqrs=",
+        "lastModified": 1797351711,
+        "narHash": "sha256-xiDBC4cIX7eRGcIbr7VwwaFFrA+CqD+H+D9BKS18/5Y=",
         "ref": "refs/heads/master",
-        "rev": "f8374f80c49910a9a17b3189477439da9709a153",
-        "revCount": 8,
+        "rev": "b2d17a0a75dcd2e72ea246e90b6fd9fcab7973d9",
+        "revCount": 9,
         "type": "git",
         "url": "file:///run/media/ssd2/self/projects/ephen/memory"
       },
@@ -156,7 +156,7 @@
         "ensemble": "ensemble",
         "freecad-mcp": "freecad-mcp",
         "home-manager": "home-manager",
-        "memory": "memory",
+        "mnemosyne": "mnemosyne",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs_2",
         "plasma-manager": "plasma-manager"
@@ -165,7 +165,7 @@
     "rust-overlay": {
       "inputs": {
         "nixpkgs": [
-          "memory",
+          "mnemosyne",
           "nixpkgs"
         ]
       },
