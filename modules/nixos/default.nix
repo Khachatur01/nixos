@@ -4,7 +4,6 @@
     ./boot.nix
     ./desktop/common.nix
     ./home-manager.nix
-    ./llama-cpp.nix
     ./locale.nix
     ./mnemosyne.nix
     ./networking.nix
