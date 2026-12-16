@@ -3,8 +3,8 @@
   imports = [
     ./boot.nix
     ./desktop/common.nix
-    ./ensemble.nix
     ./home-manager.nix
+    ./llama-cpp.nix
     ./locale.nix
     ./mnemosyne.nix
     ./networking.nix
