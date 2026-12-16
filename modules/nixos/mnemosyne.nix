@@ -3,7 +3,8 @@
   imports = [ inputs.mnemosyne.nixosModules.default ];
 
   # Mnemosyne (/run/media/ssd2/self/projects/ephen/memory): REST + MCP on
-  # 127.0.0.1:7810, web UI on http://127.0.0.1:7811. Nix only runs it: spaces,
+  # 127.0.0.1:7810, web UI on http://127.0.0.1:7811, Telegram bot push endpoint
+  # on 127.0.0.1:7812. Nix only runs it: spaces,
   # people, roles, tokens, models and reminder channels live in
   # /var/lib/mnemosyne and are changed from the web UI (Admin),
   # `mnemosyne-cli admin`, or MCP. The first start writes an admin token to
@@ -17,6 +18,12 @@
     web = {
       enable = true;
       listenAddress = "127.0.0.1:7811";
+    };
+    telegram = {
+      enable = true;
+      listenAddress = "127.0.0.1:7812";
+      botTokenFile = "/home/${username}/.config/mnemosyne-telegram/bot-token";
+      pushSecretFile = "/home/${username}/.config/mnemosyne-telegram/push-secret";
     };
   };
 
