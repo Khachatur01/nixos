@@ -53,6 +53,14 @@
     };
   };
 
+  # Logitech G29 racing wheel (046d:c24f). new-lg4ff replaces the in-kernel
+  # hid-logitech driver with fuller force feedback support; Oversteer is the
+  # configuration GUI/logitech wheel manager and ships the udev rules that let
+  # it tune the wheel without root.
+  hardware.new-lg4ff.enable = true;
+  environment.systemPackages = [ pkgs.oversteer ];
+  services.udev.packages = [ pkgs.oversteer ];
+
   # ASUS laptop tooling (fan profiles, keyboard backlight, charge limit).
   # asusd's sandboxing (ProtectSystem=strict) requires /etc/asusd to exist
   # beforehand; it never creates it itself, so the service fails to start

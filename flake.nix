@@ -20,9 +20,6 @@
       url = "github:neka-nat/freecad-mcp";
       flake = false;
     };
-    # Only for llama.cpp, which needs recent releases for new models; see
-    # modules/nixos/llama-cpp.nix.
-    nixpkgs-llama.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     # Local checkout; keeps its own pinned nixpkgs and Rust toolchain.
     mnemosyne.url = "git+file:///run/media/ssd2/self/projects/ephen/memory";
   };

@@ -9,5 +9,6 @@
     obsidian
     onlyoffice-desktopeditors
     google-chrome
+    qemu_kvm
   ];
 }
