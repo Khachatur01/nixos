@@ -13,7 +13,8 @@
     };
 
     shellAliases = {
-      claude-work = "CLAUDE_CONFIG_DIR=$HOME/.claude-work claude";
+      claude-atg-khachatur = "CLAUDE_CONFIG_DIR=$HOME/.claude-atg-khachatur claude";
+      claude-atg-susanna = "CLAUDE_CONFIG_DIR=$HOME/.claude-atg-susanna claude";
     };
 
     oh-my-zsh = {
